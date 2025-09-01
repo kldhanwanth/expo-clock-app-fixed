@@ -1,38 +1,75 @@
-# Expo/React Native Clock App
-
+Expo/React Native Clock App
 A minor clone of the iOS clock app, built with Expo.
 
 The primary goal of this app is to serve as an example of how to build a multi-theme React Native app.
 
-Features include:
+Features
+A functioning stopwatch with lap tracking
 
-- A functioning stop watch with lap tracking
-- Use system preferred color scheme
-- User customizable theme with memory of preference between sessions
-- Themed React Navigation v6
+Uses system preferred color scheme
 
-### iOS
+User customizable theme with memory of preference between sessions
 
-![iOS Example](./assets/ios.png)
+Themed React Navigation v6
 
-### Android
+Platform Examples
+iOS
+Android
+Web
+Install
+Pre-requisite: You'll need Expo installed on your machine.
 
-![Android Example](./assets/android.png)
+Clone the repository:
 
-### Web
+bash
+git clone https://github.com/ReactNativeSchool/expo-clock-app.git
+Install dependencies:
 
-![Web Example](./assets/web.png)
+bash
+yarn install
+or
 
-## Install
+bash
+npm install
+Running the App
+iOS:
 
-Pre-requisite: You'll need [Expo](https://expo.dev/) installed on your machine.
+bash
+yarn ios
+or
 
-Clone the Repo: `git clone https://github.com/ReactNativeSchool/expo-clock-app.git`
+bash
+npm run ios
+Android:
 
-Install Depedencies: `yarn install` / `npm install`
+bash
+yarn android
+or
 
-## Running the App
+bash
+npm run android
+Web:
 
-- iOS: `yarn ios` / `npm run ios`
-- Android: `yarn android` / `npm run android`
-- Web: `yarn web` / `npm run web`
+bash
+yarn web
+or
+
+bash
+npm run web
+Fixes & Maintenance Notes
+This fork contains fixes for:
+
+Resolved version mismatches of Expo SDK, React Native, and Metro bundler.
+
+Removed manual installations of incompatible metro packages, relying on Expo-managed versions.
+
+Updated dependencies to versions compatible with Expo SDK 53.
+
+Use expo install for managing dependencies to ensure correct versions.
+
+Always commit lock files (package-lock.json / yarn.lock) for consistent installs.
+
+Clear Metro cache regularly during development with:
+
+bash
+npx expo start -c
