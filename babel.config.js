@@ -1,5 +1,6 @@
-module.exports = function (api) {
+module.exports = function(api) {
   api.cache(true);
+
   return {
     presets: ["babel-preset-expo"],
     plugins: [
@@ -7,7 +8,6 @@ module.exports = function (api) {
         "module-resolver",
         {
           alias: {
-            // This needs to be mirrored in tsconfig.json
             src: "./src",
             components: "./src/components",
             constants: "./src/constants",
@@ -16,6 +16,8 @@ module.exports = function (api) {
             navigation: "./src/navigation",
             screens: "./src/screens",
           },
+          extensions: [".js", ".jsx", ".ts", ".tsx", ".json"],
+          root: ["./src"],
         },
       ],
     ],
